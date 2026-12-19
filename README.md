@@ -2,7 +2,7 @@
 
 Student: Bushra, Reg. No. 624364 — NUST, CS877 AI & ML (Dr. Fahd Sikandar Khan)
 Release tag for the submission: `d3-final`
-GitHub link: https://github.com/EngBushraNazir/cs877-tokenpacker-kv
+GitHub link: **TODO: paste your repository URL here**
 
 Model: `sunshine-lwt/TokenPacker-7b-144token` (CLIP ViT-L, Vicuna-7B in 4-bit NF4). Only the projector (36,722,688 parameters) is trained.
 Layers compared: Original `[12,16,22,23]` vs Proposed `[8,12,16,20]` (query layer −2 in both).
@@ -34,12 +34,12 @@ report/      CS877_Results_Discussion.tex and PDF
 | Table 3 (Task A checks) | run all cells of `notebooks/TOKENPACKER_THEIA_checking_100_accuracy.ipynb` |
 | Table 4 (Task B macro-F1, 3 seeds) | run `notebooks/THEIA_TokenPacker_Original_vs_Proposed_KV_{42,123,777}.ipynb`; the mean, SD, paired t test and F test are computed from the three `summary.csv` files |
 | Table 5 (cost) | same notebooks (`training_seconds`, `peak_gpu_memory_gb`, `trainable_parameters`, latency in `test_results.json`) |
-| Table 6, per-family counts, McNemar tests, option-A recall | `python scripts/analyse_predictions.py --out results --figs --run original_123=raw/original_123/test_finetuned_predictions.json --run proposed_123=raw/proposed_123/test_finetuned_predictions.json --run original_777=raw/original_777/test_finetuned_predictions.json --run proposed_777=raw/proposed_777/test_finetuned_predictions.json` (writes `results/tables/*.csv`) |
+| Table 6, per-family counts, McNemar tests, option-A recall | `python scripts/analyse_predictions.py --out results --figs --run original_42=raw/original_42/test_finetuned_predictions.json --run proposed_42=raw/proposed_42/test_finetuned_predictions.json --run original_123=raw/original_123/test_finetuned_predictions.json --run proposed_123=raw/proposed_123/test_finetuned_predictions.json --run original_777=raw/original_777/test_finetuned_predictions.json --run proposed_777=raw/proposed_777/test_finetuned_predictions.json` (writes `results/tables/*.csv`) |
 | Figure: per-family accuracy | same command with `--figs` → `results/figs/taskB_family_accuracy.png` |
 | Figures: confusion matrices | same command with `--figs` → `results/figs/conf_<run>.png` |
 | Figures: training loss | saved by each Task B notebook (`loss_curve.json`) |
 
-Seed-42 per-image predictions were not saved, so the per-family analysis covers seeds 123 and 777 only.
+The per-family analysis covers all six runs (Original and Proposed, seeds 42, 123 and 777); each run's `test_finetuned_predictions.json` goes in `raw/<config>_<seed>/`.
 
 ## Notes
 
