@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""Regenerates the per-image analysis of THEIA Task B (Tables 4-6 and Figures 2-4).
+"""Regenerates the per-image analysis of THEIA Task B (Table 6 and Figures 3-4 of the report).
 
-Input : the four test_finetuned_predictions.json files (list of records with
-        id, image, truth, prediction, correct). Seed 42 is not included because its
-        prediction files were not saved.
+Input : the test_finetuned_predictions.json files of the six runs (Original and Proposed
+        layers, seeds 42, 123 and 777); each is a list of records with
+        id, image, truth, prediction, correct.
 Output: results/tables/*.csv and results/figs/*.png
 
-Usage:
-  python scripts/analyse_predictions.py \
-      --run original_123=raw/original_123_test_finetuned_predictions.json \
-      --run proposed_123=raw/proposed_123_test_finetuned_predictions.json \
-      --run original_777=raw/original_777_test_finetuned_predictions.json \
-      --run proposed_777=raw/proposed_777_test_finetuned_predictions.json
+Usage (run names must be <config>_<seed>):
+  python scripts/analyse_predictions.py --out results --figs \
+      --run original_42=raw/original_42/test_finetuned_predictions.json \
+      --run proposed_42=raw/proposed_42/test_finetuned_predictions.json \
+      --run original_123=raw/original_123/test_finetuned_predictions.json \
+      --run proposed_123=raw/proposed_123/test_finetuned_predictions.json \
+      --run original_777=raw/original_777/test_finetuned_predictions.json \
+      --run proposed_777=raw/proposed_777/test_finetuned_predictions.json
 """
 import argparse, json, os
 from collections import Counter
@@ -36,6 +38,40 @@ def mcnemar_exact(a_correct, b_correct):
     c = int((~a_correct & b_correct).sum())
     p = 1.0 if b + c == 0 else binomtest(min(b, c), b + c, 0.5).pvalue
     return b, c, p
+
+
+def family_figure(runs):
+    """Grouped bars of test accuracy per circuit family; Original = grey, Proposed = blue."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    grey = {"42": "#3d3d3d", "123": "#7f7f7f", "777": "#bdbdbd"}
+    blue = {"42": "#0b3c75", "123": "#2f7bc4", "777": "#9cc5ea"}
+    order = [n for n in sorted(runs, key=lambda n: (int(n.split("_")[1]), n.split("_")[0] != "original"))]
+    fig, ax = plt.subplots(figsize=(7.2, 3.4))
+    w = 0.8 / len(order)
+    for i, n in enumerate(order):
+        cfg, seed = n.split("_")
+        d = runs[n]
+        acc = [100 * d[d.family == f]["correct"].mean() for f in FAMILIES]
+        col = (grey if cfg == "original" else blue)[seed]
+        ax.bar(np.arange(len(FAMILIES)) + i * w, acc, w, color=col, edgecolor="black", linewidth=0.4,
+               label=f"{cfg.capitalize()}, seed {seed}")
+    ax.axhline(100 / 6, color="black", linestyle="--", linewidth=0.8)
+    ax.set_xlim(-0.15, len(FAMILIES) + 0.5)
+    ax.text(len(FAMILIES) + 0.45, 100 / 6 + 2, "chance\n16.7%", ha="right", va="bottom", fontsize=7)
+    ax.set_xticks(np.arange(len(FAMILIES)) + 0.4 - w / 2)
+    ax.set_xticklabels(["Gate driver", "Ahuja OTA", "LDO", "Low-pass", "High-pass", "Miller OTA"], fontsize=8)
+    ax.set_ylabel("Test accuracy (%)", fontsize=9)
+    ax.set_xlabel("Circuit family", fontsize=9)
+    ax.set_ylim(0, 118)
+    ax.tick_params(labelsize=8)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    ax.legend(ncol=3, fontsize=7, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.02))
+    fig.tight_layout()
+    return fig
+
 
 
 def main():
@@ -90,19 +126,9 @@ def main():
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
         os.makedirs(f"{a.out}/figs", exist_ok=True)
-        # per-family accuracy, four runs
-        fig, ax = plt.subplots(figsize=(8, 4))
-        w = 0.8 / len(runs)
-        for i, (n, d) in enumerate(runs.items()):
-            acc = [100 * d[d.family == f]["correct"].mean() for f in FAMILIES]
-            ax.bar(np.arange(len(FAMILIES)) + i * w, acc, w, label=n.replace("_", " seed "))
-        ax.set_xticks(np.arange(len(FAMILIES)) + 0.4 - w / 2)
-        ax.set_xticklabels(FAMILIES, rotation=20)
-        ax.set_ylabel("Test accuracy (%)")
-        ax.set_xlabel("Circuit family")
-        ax.legend(fontsize=7)
-        fig.tight_layout()
-        fig.savefig(f"{a.out}/figs/taskB_family_accuracy.png", dpi=200)
+        # per-family accuracy: colour = configuration, lightness = seed
+        fig = family_figure(runs)
+        fig.savefig(f"{a.out}/figs/taskB_family_accuracy.png", dpi=300, bbox_inches="tight")
         plt.close(fig)
         # confusion matrices
         for n, d in runs.items():
