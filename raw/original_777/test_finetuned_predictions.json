@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "37",
+    "image": "base_circuits/hpf/hpf_819/hpf_819.png",
+    "truth": "F",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5133111850000205
+  },
+  {
+    "id": "36",
+    "image": "base_circuits/ldo/ldo_272/ldo_272.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5101041009993423
+  },
+  {
+    "id": "45",
+    "image": "base_circuits/gate_driver/gate_driver_959/gate_driver_959.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5095804550001048
+  },
+  {
+    "id": "3",
+    "image": "base_circuits/ldo/ldo_193/ldo_193.png",
+    "truth": "E",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5159522610001659
+  },
+  {
+    "id": "9",
+    "image": "base_circuits/ldo/ldo_678/ldo_678.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5265159730006417
+  },
+  {
+    "id": "46",
+    "image": "base_circuits/hpf/hpf_721/hpf_721.png",
+    "truth": "C",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": false,
+    "latency": 0.5096693719997347
+  },
+  {
+    "id": "22",
+    "image": "base_circuits/lpf/lpf_611/lpf_611.png",
+    "truth": "D",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5098183489999428
+  },
+  {
+    "id": "25",
+    "image": "base_circuits/ldo/ldo_226/ldo_226.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5535673590002261
+  },
+  {
+    "id": "29",
+    "image": "base_circuits/gate_driver/gate_driver_373/gate_driver_373.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5460157939996861
+  },
+  {
+    "id": "34",
+    "image": "base_circuits/gate_driver/gate_driver_538/gate_driver_538.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5470358849997865
+  },
+  {
+    "id": "41",
+    "image": "base_circuits/miller_ota/miller_ota_205/miller_ota_205.png",
+    "truth": "E",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5330030429995531
+  },
+  {
+    "id": "7",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_800/ahuja_ota_800.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5360136969993619
+  },
+  {
+    "id": "15",
+    "image": "base_circuits/lpf/lpf_292/lpf_292.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5636933710002268
+  },
+  {
+    "id": "11",
+    "image": "base_circuits/ldo/ldo_501/ldo_501.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5122031340006288
+  },
+  {
+    "id": "11",
+    "image": "base_circuits/hpf/hpf_576/hpf_576.png",
+    "truth": "D",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5179550900002141
+  },
+  {
+    "id": "8",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_308/ahuja_ota_308.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5152865160007423
+  },
+  {
+    "id": "43",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_395/ahuja_ota_395.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5130569579996518
+  },
+  {
+    "id": "40",
+    "image": "base_circuits/gate_driver/gate_driver_284/gate_driver_284.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5122616540002127
+  },
+  {
+    "id": "23",
+    "image": "base_circuits/miller_ota/miller_ota_269/miller_ota_269.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5171877029997631
+  },
+  {
+    "id": "2",
+    "image": "base_circuits/gate_driver/gate_driver_240/gate_driver_240.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5064094839999598
+  },
+  {
+    "id": "2",
+    "image": "base_circuits/ldo/ldo_465/ldo_465.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5190059289998317
+  },
+  {
+    "id": "44",
+    "image": "base_circuits/gate_driver/gate_driver_115/gate_driver_115.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5106356320002305
+  },
+  {
+    "id": "10",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_256/ahuja_ota_256.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5191016689996104
+  },
+  {
+    "id": "22",
+    "image": "base_circuits/hpf/hpf_210/hpf_210.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.517856966999716
+  },
+  {
+    "id": "34",
+    "image": "base_circuits/ldo/ldo_45/ldo_45.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5119450629999847
+  },
+  {
+    "id": "21",
+    "image": "base_circuits/gate_driver/gate_driver_464/gate_driver_464.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5072633550007595
+  },
+  {
+    "id": "22",
+    "image": "base_circuits/miller_ota/miller_ota_788/miller_ota_788.png",
+    "truth": "B",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5432932550002079
+  },
+  {
+    "id": "39",
+    "image": "base_circuits/lpf/lpf_920/lpf_920.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5353371100000004
+  },
+  {
+    "id": "46",
+    "image": "base_circuits/ldo/ldo_451/ldo_451.png",
+    "truth": "C",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.541017484000804
+  },
+  {
+    "id": "48",
+    "image": "base_circuits/miller_ota/miller_ota_951/miller_ota_951.png",
+    "truth": "E",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5351165550000587
+  },
+  {
+    "id": "5",
+    "image": "base_circuits/hpf/hpf_853/hpf_853.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5426449389997288
+  },
+  {
+    "id": "45",
+    "image": "base_circuits/ldo/ldo_52/ldo_52.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5294419660003769
+  },
+  {
+    "id": "10",
+    "image": "base_circuits/hpf/hpf_35/hpf_35.png",
+    "truth": "C",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": false,
+    "latency": 0.510413181000331
+  },
+  {
+    "id": "7",
+    "image": "base_circuits/gate_driver/gate_driver_370/gate_driver_370.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5135521550000703
+  },
+  {
+    "id": "42",
+    "image": "base_circuits/miller_ota/miller_ota_844/miller_ota_844.png",
+    "truth": "E",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": false,
+    "latency": 0.5209485080004015
+  },
+  {
+    "id": "0",
+    "image": "base_circuits/gate_driver/gate_driver_308/gate_driver_308.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5156537779994324
+  },
+  {
+    "id": "13",
+    "image": "base_circuits/lpf/lpf_102/lpf_102.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5158429900002375
+  },
+  {
+    "id": "36",
+    "image": "base_circuits/lpf/lpf_563/lpf_563.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5167631909998818
+  },
+  {
+    "id": "34",
+    "image": "base_circuits/miller_ota/miller_ota_133/miller_ota_133.png",
+    "truth": "B",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5140285529996618
+  },
+  {
+    "id": "15",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_142/ahuja_ota_142.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5155628980000984
+  },
+  {
+    "id": "15",
+    "image": "base_circuits/gate_driver/gate_driver_292/gate_driver_292.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5155721070004802
+  },
+  {
+    "id": "3",
+    "image": "base_circuits/lpf/lpf_803/lpf_803.png",
+    "truth": "B",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5155798080004388
+  },
+  {
+    "id": "48",
+    "image": "base_circuits/hpf/hpf_213/hpf_213.png",
+    "truth": "D",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5119952449995253
+  },
+  {
+    "id": "14",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_831/ahuja_ota_831.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5150948629998311
+  },
+  {
+    "id": "6",
+    "image": "base_circuits/miller_ota/miller_ota_407/miller_ota_407.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5210555629992086
+  },
+  {
+    "id": "49",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_472/ahuja_ota_472.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5396424830005344
+  },
+  {
+    "id": "5",
+    "image": "base_circuits/gate_driver/gate_driver_412/gate_driver_412.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.54790363399934
+  },
+  {
+    "id": "44",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_682/ahuja_ota_682.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5387101639998946
+  },
+  {
+    "id": "21",
+    "image": "base_circuits/lpf/lpf_855/lpf_855.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5355382509997071
+  },
+  {
+    "id": "11",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_259/ahuja_ota_259.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5604855859992313
+  },
+  {
+    "id": "27",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_537/ahuja_ota_537.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5163047559999541
+  },
+  {
+    "id": "30",
+    "image": "base_circuits/lpf/lpf_220/lpf_220.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5098961620005866
+  },
+  {
+    "id": "34",
+    "image": "base_circuits/lpf/lpf_342/lpf_342.png",
+    "truth": "C",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.520943408999301
+  },
+  {
+    "id": "46",
+    "image": "base_circuits/miller_ota/miller_ota_81/miller_ota_81.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5095692479999343
+  },
+  {
+    "id": "19",
+    "image": "base_circuits/hpf/hpf_739/hpf_739.png",
+    "truth": "C",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5141475979999086
+  },
+  {
+    "id": "14",
+    "image": "base_circuits/lpf/lpf_123/lpf_123.png",
+    "truth": "A",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5060726739993697
+  },
+  {
+    "id": "29",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_135/ahuja_ota_135.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5277936789998421
+  },
+  {
+    "id": "28",
+    "image": "base_circuits/hpf/hpf_774/hpf_774.png",
+    "truth": "C",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.512566925000101
+  },
+  {
+    "id": "28",
+    "image": "base_circuits/gate_driver/gate_driver_392/gate_driver_392.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.513001102999624
+  },
+  {
+    "id": "19",
+    "image": "base_circuits/gate_driver/gate_driver_834/gate_driver_834.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5195346049995351
+  },
+  {
+    "id": "8",
+    "image": "base_circuits/lpf/lpf_73/lpf_73.png",
+    "truth": "A",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5229622409997319
+  },
+  {
+    "id": "46",
+    "image": "base_circuits/gate_driver/gate_driver_667/gate_driver_667.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5194515700004558
+  },
+  {
+    "id": "26",
+    "image": "base_circuits/lpf/lpf_53/lpf_53.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5090276969995102
+  },
+  {
+    "id": "25",
+    "image": "base_circuits/lpf/lpf_21/lpf_21.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5327737640000123
+  },
+  {
+    "id": "12",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_545/ahuja_ota_545.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5474945289997777
+  },
+  {
+    "id": "32",
+    "image": "base_circuits/hpf/hpf_898/hpf_898.png",
+    "truth": "B",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5347803300001033
+  },
+  {
+    "id": "1",
+    "image": "base_circuits/hpf/hpf_464/hpf_464.png",
+    "truth": "A",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5494798680001622
+  },
+  {
+    "id": "8",
+    "image": "base_circuits/miller_ota/miller_ota_123/miller_ota_123.png",
+    "truth": "A",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5506790879999244
+  },
+  {
+    "id": "7",
+    "image": "base_circuits/hpf/hpf_842/hpf_842.png",
+    "truth": "D",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5126722510003674
+  },
+  {
+    "id": "17",
+    "image": "base_circuits/ldo/ldo_908/ldo_908.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5016056320000644
+  },
+  {
+    "id": "4",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_775/ahuja_ota_775.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5077659030002906
+  },
+  {
+    "id": "43",
+    "image": "base_circuits/miller_ota/miller_ota_811/miller_ota_811.png",
+    "truth": "A",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5039624320006624
+  },
+  {
+    "id": "3",
+    "image": "base_circuits/hpf/hpf_386/hpf_386.png",
+    "truth": "A",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5058024909994856
+  },
+  {
+    "id": "25",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_829/ahuja_ota_829.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5050729559998217
+  },
+  {
+    "id": "4",
+    "image": "base_circuits/lpf/lpf_29/lpf_29.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5104779049997887
+  },
+  {
+    "id": "14",
+    "image": "base_circuits/ldo/ldo_688/ldo_688.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5029767670002911
+  },
+  {
+    "id": "5",
+    "image": "base_circuits/lpf/lpf_824/lpf_824.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5036249109998607
+  },
+  {
+    "id": "50",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_697/ahuja_ota_697.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.520949605000169
+  },
+  {
+    "id": "2",
+    "image": "base_circuits/lpf/lpf_894/lpf_894.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5010189089998676
+  },
+  {
+    "id": "42",
+    "image": "base_circuits/ldo/ldo_253/ldo_253.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.51103067799977
+  },
+  {
+    "id": "16",
+    "image": "base_circuits/hpf/hpf_765/hpf_765.png",
+    "truth": "A",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5062452009997287
+  },
+  {
+    "id": "21",
+    "image": "base_circuits/hpf/hpf_308/hpf_308.png",
+    "truth": "A",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5573897399999623
+  },
+  {
+    "id": "18",
+    "image": "base_circuits/lpf/lpf_717/lpf_717.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5245399860004909
+  },
+  {
+    "id": "12",
+    "image": "base_circuits/hpf/hpf_848/hpf_848.png",
+    "truth": "B",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5232759229993462
+  },
+  {
+    "id": "42",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_647/ahuja_ota_647.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.527998235999803
+  },
+  {
+    "id": "48",
+    "image": "base_circuits/ldo/ldo_776/ldo_776.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5243011320008009
+  },
+  {
+    "id": "37",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_946/ahuja_ota_946.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5583646209997823
+  },
+  {
+    "id": "39",
+    "image": "base_circuits/ldo/ldo_743/ldo_743.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.49814901600075245
+  },
+  {
+    "id": "9",
+    "image": "base_circuits/miller_ota/miller_ota_261/miller_ota_261.png",
+    "truth": "E",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5067089929998474
+  },
+  {
+    "id": "39",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_443/ahuja_ota_443.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5061175609998827
+  },
+  {
+    "id": "28",
+    "image": "base_circuits/ldo/ldo_565/ldo_565.png",
+    "truth": "B",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5053062670003783
+  },
+  {
+    "id": "41",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_481/ahuja_ota_481.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5218598219998967
+  },
+  {
+    "id": "25",
+    "image": "base_circuits/hpf/hpf_807/hpf_807.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5015940209996188
+  },
+  {
+    "id": "4",
+    "image": "base_circuits/ldo/ldo_166/ldo_166.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5069517080000878
+  },
+  {
+    "id": "9",
+    "image": "base_circuits/lpf/lpf_239/lpf_239.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5052623499996116
+  },
+  {
+    "id": "41",
+    "image": "base_circuits/lpf/lpf_63/lpf_63.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5106929149997086
+  },
+  {
+    "id": "38",
+    "image": "base_circuits/miller_ota/miller_ota_458/miller_ota_458.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5149445520000882
+  },
+  {
+    "id": "14",
+    "image": "base_circuits/hpf/hpf_114/hpf_114.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5119052700001703
+  },
+  {
+    "id": "42",
+    "image": "base_circuits/hpf/hpf_200/hpf_200.png",
+    "truth": "B",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5073787829996945
+  },
+  {
+    "id": "37",
+    "image": "base_circuits/lpf/lpf_834/lpf_834.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5073966970003312
+  },
+  {
+    "id": "7",
+    "image": "base_circuits/lpf/lpf_778/lpf_778.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.541493052000078
+  },
+  {
+    "id": "24",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_817/ahuja_ota_817.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5499980999993568
+  },
+  {
+    "id": "35",
+    "image": "base_circuits/miller_ota/miller_ota_313/miller_ota_313.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.539755224000146
+  },
+  {
+    "id": "32",
+    "image": "base_circuits/gate_driver/gate_driver_34/gate_driver_34.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5277592470001764
+  },
+  {
+    "id": "47",
+    "image": "base_circuits/hpf/hpf_846/hpf_846.png",
+    "truth": "C",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5599511809996329
+  },
+  {
+    "id": "35",
+    "image": "base_circuits/hpf/hpf_870/hpf_870.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5049194400007764
+  },
+  {
+    "id": "41",
+    "image": "base_circuits/ldo/ldo_374/ldo_374.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5081204399994022
+  },
+  {
+    "id": "13",
+    "image": "base_circuits/ldo/ldo_50/ldo_50.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5284207980002975
+  },
+  {
+    "id": "45",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_606/ahuja_ota_606.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5079518009997628
+  },
+  {
+    "id": "6",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_160/ahuja_ota_160.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5094183659994087
+  },
+  {
+    "id": "9",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_602/ahuja_ota_602.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5119587899998805
+  },
+  {
+    "id": "26",
+    "image": "base_circuits/ldo/ldo_780/ldo_780.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5129546950001895
+  },
+  {
+    "id": "0",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_580/ahuja_ota_580.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5085130320003373
+  },
+  {
+    "id": "33",
+    "image": "base_circuits/gate_driver/gate_driver_383/gate_driver_383.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5105632710001373
+  },
+  {
+    "id": "45",
+    "image": "base_circuits/hpf/hpf_281/hpf_281.png",
+    "truth": "D",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.512702803999673
+  },
+  {
+    "id": "45",
+    "image": "base_circuits/lpf/lpf_775/lpf_775.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5145244549994459
+  },
+  {
+    "id": "1",
+    "image": "base_circuits/gate_driver/gate_driver_584/gate_driver_584.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5128108330000032
+  },
+  {
+    "id": "46",
+    "image": "base_circuits/lpf/lpf_140/lpf_140.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5168896079994738
+  },
+  {
+    "id": "38",
+    "image": "base_circuits/hpf/hpf_447/hpf_447.png",
+    "truth": "B",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5430399420001777
+  },
+  {
+    "id": "34",
+    "image": "base_circuits/hpf/hpf_414/hpf_414.png",
+    "truth": "D",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5495626270003413
+  },
+  {
+    "id": "29",
+    "image": "base_circuits/hpf/hpf_169/hpf_169.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5395824100005484
+  },
+  {
+    "id": "29",
+    "image": "base_circuits/ldo/ldo_375/ldo_375.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5334699949999049
+  },
+  {
+    "id": "0",
+    "image": "base_circuits/miller_ota/miller_ota_336/miller_ota_336.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5750468639998871
+  },
+  {
+    "id": "31",
+    "image": "base_circuits/ldo/ldo_552/ldo_552.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.514223002000108
+  },
+  {
+    "id": "22",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_296/ahuja_ota_296.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5180261609993977
+  },
+  {
+    "id": "28",
+    "image": "base_circuits/miller_ota/miller_ota_143/miller_ota_143.png",
+    "truth": "F",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5199221489992851
+  },
+  {
+    "id": "17",
+    "image": "base_circuits/miller_ota/miller_ota_346/miller_ota_346.png",
+    "truth": "F",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.517346286999782
+  },
+  {
+    "id": "16",
+    "image": "base_circuits/miller_ota/miller_ota_24/miller_ota_24.png",
+    "truth": "F",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5323115800001688
+  },
+  {
+    "id": "43",
+    "image": "base_circuits/gate_driver/gate_driver_490/gate_driver_490.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5082063780000681
+  },
+  {
+    "id": "16",
+    "image": "base_circuits/lpf/lpf_892/lpf_892.png",
+    "truth": "A",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5137476609997975
+  },
+  {
+    "id": "1",
+    "image": "base_circuits/lpf/lpf_331/lpf_331.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5148920949995954
+  },
+  {
+    "id": "33",
+    "image": "base_circuits/miller_ota/miller_ota_94/miller_ota_94.png",
+    "truth": "F",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5156022559995108
+  },
+  {
+    "id": "49",
+    "image": "base_circuits/ldo/ldo_420/ldo_420.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5114118490000692
+  },
+  {
+    "id": "37",
+    "image": "base_circuits/gate_driver/gate_driver_321/gate_driver_321.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.521258509999825
+  },
+  {
+    "id": "30",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_577/ahuja_ota_577.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5223161880003317
+  },
+  {
+    "id": "9",
+    "image": "base_circuits/hpf/hpf_951/hpf_951.png",
+    "truth": "A",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5132101799999873
+  },
+  {
+    "id": "16",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_227/ahuja_ota_227.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5451182529996004
+  },
+  {
+    "id": "21",
+    "image": "base_circuits/miller_ota/miller_ota_433/miller_ota_433.png",
+    "truth": "B",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5420909040003608
+  },
+  {
+    "id": "38",
+    "image": "base_circuits/lpf/lpf_557/lpf_557.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5519083609997324
+  },
+  {
+    "id": "23",
+    "image": "base_circuits/gate_driver/gate_driver_345/gate_driver_345.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5362467230006587
+  },
+  {
+    "id": "48",
+    "image": "base_circuits/lpf/lpf_659/lpf_659.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5427269480005634
+  },
+  {
+    "id": "12",
+    "image": "base_circuits/miller_ota/miller_ota_989/miller_ota_989.png",
+    "truth": "C",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5668476920000103
+  },
+  {
+    "id": "49",
+    "image": "base_circuits/lpf/lpf_159/lpf_159.png",
+    "truth": "A",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.512213012999382
+  },
+  {
+    "id": "18",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_570/ahuja_ota_570.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5194492099999479
+  },
+  {
+    "id": "48",
+    "image": "base_circuits/gate_driver/gate_driver_711/gate_driver_711.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5275722449996465
+  },
+  {
+    "id": "27",
+    "image": "base_circuits/gate_driver/gate_driver_641/gate_driver_641.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5097153050000998
+  },
+  {
+    "id": "3",
+    "image": "base_circuits/miller_ota/miller_ota_818/miller_ota_818.png",
+    "truth": "D",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5047164130000965
+  },
+  {
+    "id": "22",
+    "image": "base_circuits/ldo/ldo_760/ldo_760.png",
+    "truth": "D",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5194606660006684
+  },
+  {
+    "id": "34",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_812/ahuja_ota_812.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5257030630000372
+  },
+  {
+    "id": "26",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_624/ahuja_ota_624.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5141843549999976
+  },
+  {
+    "id": "1",
+    "image": "base_circuits/miller_ota/miller_ota_416/miller_ota_416.png",
+    "truth": "F",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5184509070004424
+  },
+  {
+    "id": "35",
+    "image": "base_circuits/gate_driver/gate_driver_451/gate_driver_451.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5096206930002154
+  },
+  {
+    "id": "24",
+    "image": "base_circuits/gate_driver/gate_driver_906/gate_driver_906.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5029613779997817
+  },
+  {
+    "id": "13",
+    "image": "base_circuits/gate_driver/gate_driver_824/gate_driver_824.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5153256960002182
+  },
+  {
+    "id": "3",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_283/ahuja_ota_283.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5121467179997126
+  },
+  {
+    "id": "32",
+    "image": "base_circuits/miller_ota/miller_ota_359/miller_ota_359.png",
+    "truth": "A",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5382310509994568
+  },
+  {
+    "id": "28",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_645/ahuja_ota_645.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5728646890001983
+  },
+  {
+    "id": "15",
+    "image": "base_circuits/miller_ota/miller_ota_441/miller_ota_441.png",
+    "truth": "D",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5423799250002048
+  },
+  {
+    "id": "6",
+    "image": "base_circuits/lpf/lpf_536/lpf_536.png",
+    "truth": "A",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5326733219999369
+  },
+  {
+    "id": "12",
+    "image": "base_circuits/gate_driver/gate_driver_835/gate_driver_835.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5294553499998074
+  },
+  {
+    "id": "22",
+    "image": "base_circuits/gate_driver/gate_driver_836/gate_driver_836.png",
+    "truth": "E",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5118185630008156
+  },
+  {
+    "id": "10",
+    "image": "base_circuits/miller_ota/miller_ota_414/miller_ota_414.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5071633229999861
+  },
+  {
+    "id": "47",
+    "image": "base_circuits/miller_ota/miller_ota_603/miller_ota_603.png",
+    "truth": "D",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5067401030000838
+  },
+  {
+    "id": "38",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_671/ahuja_ota_671.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5097707839995564
+  },
+  {
+    "id": "35",
+    "image": "base_circuits/lpf/lpf_925/lpf_925.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5108281450002323
+  },
+  {
+    "id": "33",
+    "image": "base_circuits/hpf/hpf_809/hpf_809.png",
+    "truth": "C",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5060492019993035
+  },
+  {
+    "id": "17",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_387/ahuja_ota_387.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5078888640000514
+  },
+  {
+    "id": "28",
+    "image": "base_circuits/lpf/lpf_476/lpf_476.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5104005329994834
+  },
+  {
+    "id": "23",
+    "image": "base_circuits/lpf/lpf_386/lpf_386.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5005469549996633
+  },
+  {
+    "id": "17",
+    "image": "base_circuits/lpf/lpf_219/lpf_219.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5073524959998394
+  },
+  {
+    "id": "25",
+    "image": "base_circuits/miller_ota/miller_ota_421/miller_ota_421.png",
+    "truth": "F",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5071994930003711
+  },
+  {
+    "id": "24",
+    "image": "base_circuits/lpf/lpf_472/lpf_472.png",
+    "truth": "A",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5140498539994951
+  },
+  {
+    "id": "11",
+    "image": "base_circuits/gate_driver/gate_driver_165/gate_driver_165.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5070453600001201
+  },
+  {
+    "id": "40",
+    "image": "base_circuits/miller_ota/miller_ota_489/miller_ota_489.png",
+    "truth": "E",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5520711580002171
+  },
+  {
+    "id": "20",
+    "image": "base_circuits/lpf/lpf_47/lpf_47.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5356604150001658
+  },
+  {
+    "id": "47",
+    "image": "base_circuits/gate_driver/gate_driver_650/gate_driver_650.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5354624929996135
+  },
+  {
+    "id": "18",
+    "image": "base_circuits/gate_driver/gate_driver_998/gate_driver_998.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5308382709999933
+  },
+  {
+    "id": "5",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_888/ahuja_ota_888.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5453461119996064
+  },
+  {
+    "id": "49",
+    "image": "base_circuits/gate_driver/gate_driver_68/gate_driver_68.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5568787950005571
+  },
+  {
+    "id": "7",
+    "image": "base_circuits/miller_ota/miller_ota_558/miller_ota_558.png",
+    "truth": "A",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5104301659994235
+  },
+  {
+    "id": "37",
+    "image": "base_circuits/miller_ota/miller_ota_231/miller_ota_231.png",
+    "truth": "E",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5081489880003573
+  },
+  {
+    "id": "44",
+    "image": "base_circuits/lpf/lpf_862/lpf_862.png",
+    "truth": "E",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": false,
+    "latency": 0.5094712780000918
+  },
+  {
+    "id": "5",
+    "image": "base_circuits/miller_ota/miller_ota_154/miller_ota_154.png",
+    "truth": "E",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5226758180006073
+  },
+  {
+    "id": "21",
+    "image": "base_circuits/ldo/ldo_757/ldo_757.png",
+    "truth": "B",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5155069870006628
+  },
+  {
+    "id": "12",
+    "image": "base_circuits/ldo/ldo_284/ldo_284.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5113754719995995
+  },
+  {
+    "id": "44",
+    "image": "base_circuits/hpf/hpf_17/hpf_17.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5109119230000942
+  },
+  {
+    "id": "24",
+    "image": "base_circuits/ldo/ldo_855/ldo_855.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.509294406000663
+  },
+  {
+    "id": "19",
+    "image": "base_circuits/ldo/ldo_141/ldo_141.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5129595400003382
+  },
+  {
+    "id": "17",
+    "image": "base_circuits/hpf/hpf_622/hpf_622.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5141028980006013
+  },
+  {
+    "id": "18",
+    "image": "base_circuits/miller_ota/miller_ota_748/miller_ota_748.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5125593960001424
+  },
+  {
+    "id": "2",
+    "image": "base_circuits/hpf/hpf_634/hpf_634.png",
+    "truth": "D",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5125421430002461
+  },
+  {
+    "id": "13",
+    "image": "base_circuits/miller_ota/miller_ota_191/miller_ota_191.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5761791759996413
+  },
+  {
+    "id": "5",
+    "image": "base_circuits/ldo/ldo_39/ldo_39.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5397123610000563
+  },
+  {
+    "id": "44",
+    "image": "base_circuits/ldo/ldo_105/ldo_105.png",
+    "truth": "A",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5379154160000326
+  },
+  {
+    "id": "15",
+    "image": "base_circuits/hpf/hpf_62/hpf_62.png",
+    "truth": "E",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": false,
+    "latency": 0.5366393610001978
+  },
+  {
+    "id": "16",
+    "image": "base_circuits/ldo/ldo_360/ldo_360.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5277114129994516
+  },
+  {
+    "id": "37",
+    "image": "base_circuits/ldo/ldo_893/ldo_893.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.569182663999527
+  },
+  {
+    "id": "43",
+    "image": "base_circuits/ldo/ldo_939/ldo_939.png",
+    "truth": "A",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5145235949994458
+  },
+  {
+    "id": "30",
+    "image": "base_circuits/ldo/ldo_871/ldo_871.png",
+    "truth": "B",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.510455011999511
+  },
+  {
+    "id": "31",
+    "image": "base_circuits/hpf/hpf_584/hpf_584.png",
+    "truth": "A",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5121930469995277
+  },
+  {
+    "id": "1",
+    "image": "base_circuits/ldo/ldo_434/ldo_434.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5237688000006528
+  },
+  {
+    "id": "20",
+    "image": "base_circuits/ldo/ldo_397/ldo_397.png",
+    "truth": "C",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5053467049992832
+  },
+  {
+    "id": "4",
+    "image": "base_circuits/hpf/hpf_821/hpf_821.png",
+    "truth": "A",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5092508329998964
+  },
+  {
+    "id": "44",
+    "image": "base_circuits/miller_ota/miller_ota_957/miller_ota_957.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5100853280000592
+  },
+  {
+    "id": "40",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_229/ahuja_ota_229.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5101197940002749
+  },
+  {
+    "id": "12",
+    "image": "base_circuits/lpf/lpf_871/lpf_871.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.506540811999912
+  },
+  {
+    "id": "10",
+    "image": "base_circuits/ldo/ldo_315/ldo_315.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5100461499996527
+  },
+  {
+    "id": "4",
+    "image": "base_circuits/miller_ota/miller_ota_808/miller_ota_808.png",
+    "truth": "A",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5159473969997634
+  },
+  {
+    "id": "36",
+    "image": "base_circuits/gate_driver/gate_driver_405/gate_driver_405.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5106740280007216
+  },
+  {
+    "id": "26",
+    "image": "base_circuits/gate_driver/gate_driver_599/gate_driver_599.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5105951629993797
+  },
+  {
+    "id": "11",
+    "image": "base_circuits/miller_ota/miller_ota_977/miller_ota_977.png",
+    "truth": "D",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5472043279996797
+  },
+  {
+    "id": "8",
+    "image": "base_circuits/hpf/hpf_564/hpf_564.png",
+    "truth": "E",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5378386850006791
+  },
+  {
+    "id": "31",
+    "image": "base_circuits/miller_ota/miller_ota_684/miller_ota_684.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5444450859995413
+  },
+  {
+    "id": "41",
+    "image": "base_circuits/gate_driver/gate_driver_926/gate_driver_926.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5387656009997954
+  },
+  {
+    "id": "14",
+    "image": "base_circuits/miller_ota/miller_ota_644/miller_ota_644.png",
+    "truth": "A",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5375341330000083
+  },
+  {
+    "id": "30",
+    "image": "base_circuits/hpf/hpf_541/hpf_541.png",
+    "truth": "F",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5383140869998897
+  },
+  {
+    "id": "27",
+    "image": "base_circuits/lpf/lpf_707/lpf_707.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5109878610001033
+  },
+  {
+    "id": "4",
+    "image": "base_circuits/gate_driver/gate_driver_857/gate_driver_857.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5076347399999577
+  },
+  {
+    "id": "46",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_216/ahuja_ota_216.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5104806489998737
+  },
+  {
+    "id": "19",
+    "image": "base_circuits/lpf/lpf_358/lpf_358.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5123222480006007
+  },
+  {
+    "id": "49",
+    "image": "base_circuits/miller_ota/miller_ota_165/miller_ota_165.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5132205720001366
+  },
+  {
+    "id": "20",
+    "image": "base_circuits/miller_ota/miller_ota_572/miller_ota_572.png",
+    "truth": "D",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5107158159999017
+  },
+  {
+    "id": "0",
+    "image": "base_circuits/hpf/hpf_137/hpf_137.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5155232219995014
+  },
+  {
+    "id": "8",
+    "image": "base_circuits/gate_driver/gate_driver_764/gate_driver_764.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5104316520000793
+  },
+  {
+    "id": "47",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_102/ahuja_ota_102.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5159556430007797
+  },
+  {
+    "id": "7",
+    "image": "base_circuits/ldo/ldo_478/ldo_478.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.513958580999315
+  },
+  {
+    "id": "26",
+    "image": "base_circuits/hpf/hpf_561/hpf_561.png",
+    "truth": "D",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5107228010001563
+  },
+  {
+    "id": "33",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_450/ahuja_ota_450.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5134912829998939
+  },
+  {
+    "id": "29",
+    "image": "base_circuits/miller_ota/miller_ota_390/miller_ota_390.png",
+    "truth": "A",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5218931629997314
+  },
+  {
+    "id": "35",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_446/ahuja_ota_446.png",
+    "truth": "A",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5391173979996893
+  },
+  {
+    "id": "8",
+    "image": "base_circuits/ldo/ldo_500/ldo_500.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5467697449994375
+  },
+  {
+    "id": "15",
+    "image": "base_circuits/ldo/ldo_413/ldo_413.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5368331640001998
+  },
+  {
+    "id": "39",
+    "image": "base_circuits/gate_driver/gate_driver_209/gate_driver_209.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5434467989998666
+  },
+  {
+    "id": "20",
+    "image": "base_circuits/hpf/hpf_494/hpf_494.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5512834990004194
+  },
+  {
+    "id": "20",
+    "image": "base_circuits/gate_driver/gate_driver_425/gate_driver_425.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5130356179997762
+  },
+  {
+    "id": "1",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_546/ahuja_ota_546.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5102039550001791
+  },
+  {
+    "id": "42",
+    "image": "base_circuits/gate_driver/gate_driver_440/gate_driver_440.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5121888469993792
+  },
+  {
+    "id": "0",
+    "image": "base_circuits/lpf/lpf_92/lpf_92.png",
+    "truth": "F",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5074139080006717
+  },
+  {
+    "id": "9",
+    "image": "base_circuits/gate_driver/gate_driver_319/gate_driver_319.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5254138780001085
+  },
+  {
+    "id": "11",
+    "image": "base_circuits/lpf/lpf_458/lpf_458.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5109196179992068
+  },
+  {
+    "id": "36",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_54/ahuja_ota_54.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5107881610001641
+  },
+  {
+    "id": "2",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_423/ahuja_ota_423.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.512085002999811
+  },
+  {
+    "id": "18",
+    "image": "base_circuits/hpf/hpf_339/hpf_339.png",
+    "truth": "C",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5121481890000723
+  },
+  {
+    "id": "43",
+    "image": "base_circuits/lpf/lpf_168/lpf_168.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5142460799997934
+  },
+  {
+    "id": "19",
+    "image": "base_circuits/miller_ota/miller_ota_912/miller_ota_912.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5183092090001082
+  },
+  {
+    "id": "33",
+    "image": "base_circuits/ldo/ldo_441/ldo_441.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5152119289996335
+  },
+  {
+    "id": "38",
+    "image": "base_circuits/ldo/ldo_898/ldo_898.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5143389450004179
+  },
+  {
+    "id": "23",
+    "image": "base_circuits/ldo/ldo_275/ldo_275.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5415128380000169
+  },
+  {
+    "id": "43",
+    "image": "base_circuits/hpf/hpf_459/hpf_459.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5390228880005452
+  },
+  {
+    "id": "10",
+    "image": "base_circuits/lpf/lpf_260/lpf_260.png",
+    "truth": "C",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5392466500006776
+  },
+  {
+    "id": "42",
+    "image": "base_circuits/lpf/lpf_336/lpf_336.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5331386010002461
+  },
+  {
+    "id": "21",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_649/ahuja_ota_649.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5447166310004832
+  },
+  {
+    "id": "29",
+    "image": "base_circuits/lpf/lpf_24/lpf_24.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5167078600006789
+  },
+  {
+    "id": "45",
+    "image": "base_circuits/miller_ota/miller_ota_331/miller_ota_331.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5080113089998122
+  },
+  {
+    "id": "33",
+    "image": "base_circuits/lpf/lpf_204/lpf_204.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5120083080000768
+  },
+  {
+    "id": "6",
+    "image": "base_circuits/gate_driver/gate_driver_809/gate_driver_809.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5092384479994507
+  },
+  {
+    "id": "40",
+    "image": "base_circuits/hpf/hpf_115/hpf_115.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5153347779996693
+  },
+  {
+    "id": "36",
+    "image": "base_circuits/hpf/hpf_157/hpf_157.png",
+    "truth": "F",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5083044470002278
+  },
+  {
+    "id": "16",
+    "image": "base_circuits/gate_driver/gate_driver_598/gate_driver_598.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5123975249998693
+  },
+  {
+    "id": "48",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_905/ahuja_ota_905.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5099434300000212
+  },
+  {
+    "id": "23",
+    "image": "base_circuits/hpf/hpf_890/hpf_890.png",
+    "truth": "F",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5082844770004158
+  },
+  {
+    "id": "47",
+    "image": "base_circuits/lpf/lpf_974/lpf_974.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5161323340007584
+  },
+  {
+    "id": "30",
+    "image": "base_circuits/miller_ota/miller_ota_368/miller_ota_368.png",
+    "truth": "E",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5140351780000856
+  },
+  {
+    "id": "30",
+    "image": "base_circuits/gate_driver/gate_driver_155/gate_driver_155.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5147361939998518
+  },
+  {
+    "id": "6",
+    "image": "base_circuits/hpf/hpf_983/hpf_983.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.526070898999933
+  },
+  {
+    "id": "32",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_266/ahuja_ota_266.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5491705940003158
+  },
+  {
+    "id": "41",
+    "image": "base_circuits/hpf/hpf_805/hpf_805.png",
+    "truth": "C",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5344472919996406
+  },
+  {
+    "id": "0",
+    "image": "base_circuits/ldo/ldo_810/ldo_810.png",
+    "truth": "F",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": false,
+    "latency": 0.5365837260005719
+  },
+  {
+    "id": "27",
+    "image": "base_circuits/ldo/ldo_636/ldo_636.png",
+    "truth": "B",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5311374949997116
+  },
+  {
+    "id": "40",
+    "image": "base_circuits/ldo/ldo_769/ldo_769.png",
+    "truth": "E",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5554058750003605
+  },
+  {
+    "id": "10",
+    "image": "base_circuits/gate_driver/gate_driver_475/gate_driver_475.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5570696220001992
+  },
+  {
+    "id": "32",
+    "image": "base_circuits/lpf/lpf_513/lpf_513.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5122371769994061
+  },
+  {
+    "id": "24",
+    "image": "base_circuits/miller_ota/miller_ota_782/miller_ota_782.png",
+    "truth": "B",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5091648590005207
+  },
+  {
+    "id": "31",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_318/ahuja_ota_318.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5098908630006918
+  },
+  {
+    "id": "27",
+    "image": "base_circuits/hpf/hpf_923/hpf_923.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5038382200000342
+  },
+  {
+    "id": "39",
+    "image": "base_circuits/miller_ota/miller_ota_709/miller_ota_709.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5070141529995453
+  },
+  {
+    "id": "25",
+    "image": "base_circuits/gate_driver/gate_driver_585/gate_driver_585.png",
+    "truth": "B",
+    "prediction": "B",
+    "answer_text": "B",
+    "correct": true,
+    "latency": 0.5254771460004122
+  },
+  {
+    "id": "27",
+    "image": "base_circuits/miller_ota/miller_ota_771/miller_ota_771.png",
+    "truth": "E",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5023815159993319
+  },
+  {
+    "id": "31",
+    "image": "base_circuits/lpf/lpf_310/lpf_310.png",
+    "truth": "C",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.49648652199994103
+  },
+  {
+    "id": "17",
+    "image": "base_circuits/gate_driver/gate_driver_223/gate_driver_223.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5062309340000866
+  },
+  {
+    "id": "35",
+    "image": "base_circuits/ldo/ldo_323/ldo_323.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5097570879997875
+  },
+  {
+    "id": "40",
+    "image": "base_circuits/lpf/lpf_922/lpf_922.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5119440090002172
+  },
+  {
+    "id": "39",
+    "image": "base_circuits/hpf/hpf_920/hpf_920.png",
+    "truth": "A",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5137495150001996
+  },
+  {
+    "id": "38",
+    "image": "base_circuits/gate_driver/gate_driver_706/gate_driver_706.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5315609210001639
+  },
+  {
+    "id": "20",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_345/ahuja_ota_345.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5382193390005341
+  },
+  {
+    "id": "31",
+    "image": "base_circuits/gate_driver/gate_driver_84/gate_driver_84.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5487488979997579
+  },
+  {
+    "id": "13",
+    "image": "base_circuits/hpf/hpf_155/hpf_155.png",
+    "truth": "D",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5494879839998248
+  },
+  {
+    "id": "26",
+    "image": "base_circuits/miller_ota/miller_ota_107/miller_ota_107.png",
+    "truth": "F",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": false,
+    "latency": 0.5318331799999214
+  },
+  {
+    "id": "47",
+    "image": "base_circuits/ldo/ldo_123/ldo_123.png",
+    "truth": "E",
+    "prediction": "E",
+    "answer_text": "E",
+    "correct": true,
+    "latency": 0.5531870849999905
+  },
+  {
+    "id": "23",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_677/ahuja_ota_677.png",
+    "truth": "C",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": true,
+    "latency": 0.5059768910005005
+  },
+  {
+    "id": "19",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_257/ahuja_ota_257.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5044220749996384
+  },
+  {
+    "id": "2",
+    "image": "base_circuits/miller_ota/miller_ota_728/miller_ota_728.png",
+    "truth": "F",
+    "prediction": "C",
+    "answer_text": "C",
+    "correct": false,
+    "latency": 0.5227470630006792
+  },
+  {
+    "id": "18",
+    "image": "base_circuits/ldo/ldo_849/ldo_849.png",
+    "truth": "C",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": false,
+    "latency": 0.5025778649996937
+  },
+  {
+    "id": "36",
+    "image": "base_circuits/miller_ota/miller_ota_561/miller_ota_561.png",
+    "truth": "B",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": false,
+    "latency": 0.5089118349997079
+  },
+  {
+    "id": "13",
+    "image": "base_circuits/ahuja_ota/ahuja_ota_367/ahuja_ota_367.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5050038950003
+  },
+  {
+    "id": "14",
+    "image": "base_circuits/gate_driver/gate_driver_518/gate_driver_518.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5056869099998949
+  },
+  {
+    "id": "6",
+    "image": "base_circuits/ldo/ldo_172/ldo_172.png",
+    "truth": "F",
+    "prediction": "F",
+    "answer_text": "F",
+    "correct": true,
+    "latency": 0.5093282340003498
+  },
+  {
+    "id": "3",
+    "image": "base_circuits/gate_driver/gate_driver_75/gate_driver_75.png",
+    "truth": "A",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": true,
+    "latency": 0.5058099380003114
+  },
+  {
+    "id": "24",
+    "image": "base_circuits/hpf/hpf_439/hpf_439.png",
+    "truth": "D",
+    "prediction": "D",
+    "answer_text": "D",
+    "correct": true,
+    "latency": 0.5107018170001538
+  },
+  {
+    "id": "32",
+    "image": "base_circuits/ldo/ldo_216/ldo_216.png",
+    "truth": "B",
+    "prediction": "A",
+    "answer_text": "A",
+    "correct": false,
+    "latency": 0.510138440999981
+  }
+]
